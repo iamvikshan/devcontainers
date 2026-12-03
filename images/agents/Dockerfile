@@ -5,7 +5,7 @@ FROM ghcr.io/iamvikshan/devcontainer/ubun-tu-node:latest
 ARG BUN_VERSION="1.4.5"
 
 # renovate: datasource=node-version depName=node
-ARG NODE_VERSION="26.13.1"
+ARG NODE_VERSION="26.14.0"
 
 # renovate: datasource=github-releases depName=jdx/aube
 ARG AUBE_VERSION="2.11.1"

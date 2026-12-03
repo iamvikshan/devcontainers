@@ -13,7 +13,7 @@ FROM ghcr.io/iamvikshan/devcontainer/ubuntu:latest
 ARG BUN_VERSION
 
 # renovate: datasource=node-version depName=node
-ARG NODE_VERSION="26.13.1"
+ARG NODE_VERSION="26.14.0"
 
 # renovate: datasource=github-releases depName=jdx/aube
 ARG AUBE_VERSION="2.11.1"
