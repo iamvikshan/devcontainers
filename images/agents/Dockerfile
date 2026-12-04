@@ -8,7 +8,7 @@ ARG BUN_VERSION="1.4.5"
 ARG NODE_VERSION="26.13.1"
 
 # renovate: datasource=github-releases depName=jdx/aube
-ARG AUBE_VERSION="2.11.1"
+ARG AUBE_VERSION="2.11.3"
 
 USER root
 
