@@ -10,12 +10,12 @@ setup, so the examples below use `zsh`.
 
 | Image            | Base     | Tools                              | Size     | Use Case                      |
 | ---------------- | -------- | ---------------------------------- | -------- | ----------------------------- |
-| **bun**          | oven/bun | Bun, Git                           | ~134 MB | Bun-only projects             |
-| **bunode**       | oven/bun | Bun, Node.js, npm, Git             | ~158 MB | Full-stack with Bun + Node.js |
-| **ubun-tu**      | Ubuntu   | Bun, Git                           | ~201 MB | Ubuntu-based Bun development  |
-| **ubun-tu-node** | Ubuntu   | Bun, Node.js, npm, Git             | ~296 MB | Ubuntu-based full-stack       |
+| **bun**          | oven/bun | Bun, Git                           | ~142 MB | Bun-only projects             |
+| **bunode**       | oven/bun | Bun, Node.js, npm, Git             | ~167 MB | Full-stack with Bun + Node.js |
+| **ubun-tu**      | Ubuntu   | Bun, Git                           | ~208 MB | Ubuntu-based Bun development  |
+| **ubun-tu-node** | Ubuntu   | Bun, Node.js, npm, Git             | ~304 MB | Ubuntu-based full-stack       |
 | **agents**       | oven/bun | Bun, Node.js, npm, agy, CodeRabbit | ~1231 MB | Personal AI workspace         |
-| **ubuntu**       | Ubuntu   | Python, jq, Git, curl              | ~149 MB | Tools-only automation         |
+| **ubuntu**       | Ubuntu   | Python, jq, Git, curl              | ~157 MB | Tools-only automation         |
 
 ### 2. Registry Options
 
