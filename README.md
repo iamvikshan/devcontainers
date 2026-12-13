@@ -20,7 +20,7 @@ interactive shell experience.
 | **bun** | 142 MB | Alpine | ✅  | ❌      | Pure Bun projects         |
 | **bunode** | 167 MB | Alpine | ✅  | ✅      | Full-stack development    |
 | **ubun-tu** | 208 MB | Ubuntu | ✅  | ❌      | Ubuntu-based Bun projects |
-| **ubun-tu-node** | 304 MB | Ubuntu | ✅  | ✅      | Ubuntu full-stack         |
+| **ubun-tu-node** | 305 MB | Ubuntu | ✅  | ✅      | Ubuntu full-stack         |
 | **agents** | 1231 MB | Alpine | ✅  | ✅      | Personal AI workspace     |
 | **ubuntu** | 157 MB | Ubuntu | ❌  | ❌      | Tools-only automation     |
 
