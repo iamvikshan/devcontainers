@@ -2,7 +2,7 @@
   "name": "uBUNtu",
   "image": "vikshan/ubun-tu:latest",
   "features": {
-    "ghcr.io/devcontainers/features/docker-outside-of-docker:1.10.3": {
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1.11.0": {
       "moby": false,
       "installDockerBuildx": true
     }
