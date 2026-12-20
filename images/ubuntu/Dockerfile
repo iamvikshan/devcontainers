@@ -1,7 +1,7 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
 # renovate: datasource=docker depName=ubuntu
-ARG UBUNTU_VERSION="26.04"
+ARG UBUNTU_VERSION="26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd"
 
 FROM ubuntu:${UBUNTU_VERSION}
 

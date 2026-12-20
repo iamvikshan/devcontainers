@@ -1,13 +1,13 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
 # renovate: datasource=docker depName=oven/bun
-ARG BUN_VERSION="1.4.5"
+ARG BUN_VERSION="1.5.0"
 
 # 1. Define Bun Source for Multi-Stage Copy (using glibc-compatible slim image)
 FROM oven/bun:${BUN_VERSION}-slim AS bun_source
 
 # 2. Base Image Tracking
-FROM ghcr.io/iamvikshan/devcontainer/ubuntu:latest
+FROM ghcr.io/iamvikshan/devcontainer/ubuntu:latest@sha256:6d66c41c604c0b7b7f7b6d0b15438c97c81f381e62b2c82d411cebd938c51459
 
 # 3. Re-declare ARGs for Renovate tracking and Label injection
 ARG BUN_VERSION

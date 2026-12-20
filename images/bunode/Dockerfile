@@ -1,9 +1,9 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
-FROM ghcr.io/iamvikshan/devcontainer/bun:latest
+FROM ghcr.io/iamvikshan/devcontainer/bun:latest@sha256:ef377fde2866257c168177e5880f99673abf747eef6da2d1008751426932bed1
 
 # renovate: datasource=docker depName=oven/bun
-ARG BUN_VERSION="1.4.5"
+ARG BUN_VERSION="1.5.0"
 
 ARG USERNAME=root
 
