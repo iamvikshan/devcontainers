@@ -14,13 +14,13 @@
 - **Runtime**: `bun` is the primary runtime for scripts and formatting. Node.js is not directly available; use `bun` for package management and script execution.
 - **Dependency Management**: Uses Bun (`bun.lock` is present). Dependencies are installed with `bun install`.
 - **Linting & Formatting**:
-  - `bun run f` to write formatting using `oxfmt --write`.
-  - `bun run f:check` to check formatting using `oxfmt --check`.
+  - `bun run f` to write formatting using `bun fmt`.
+  - `bun run f:check` to check formatting using `bun fmt --list-different`.
 
 ## Code Conventions
 
 - **TypeScript**: ESM syntax, single quotes, no semicolons, 2-space indentation.
-- **Formatting Defaults**: Formatted with `oxfmt` (using `.oxfmtrc.json` as the source of truth). Double quotes are used for JSON/YAML.
+- **Formatting Defaults**: Formatted with `bun fmt` (using `bunfig.toml` as the source of truth). Double quotes are used for JSON/YAML.
 
 ## Container-Image Conventions
 

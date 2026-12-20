@@ -1,13 +1,11 @@
 {
   "scripts": {
-    "prepare": "test -d .git && husky || true",
-    "f": "oxfmt --write .",
-    "f:check": "oxfmt --check .",
+    "prepare": "test -d .git && git config core.hooksPath .githooks || true",
+    "f": "bun fmt",
+    "f:check": "bun fmt --list-different",
     "bs": "mkdir -p scripts && curl -sL https://raw.githubusercontent.com/iamvikshan/.github/main/scripts/bootstrap.sh > scripts/bootstrap.sh && chmod +x scripts/bootstrap.sh && scripts/bootstrap.sh",
-    "upd": "sudo apt update -y && sudo apt upgrade -y && bun upgrade && bun update && bun f"
-  },
-  "devDependencies": {
-    "oxfmt": "^0.83.0",
-    "lint-staged": "^17.7.0"
+    "upd": "sudo apt update -y && sudo apt upgrade -y && bun upgrade && bun update && bun f",
+    "f:changed": "bun fmt --changed",
+    "f:staged": "bun fmt --staged"
   }
 }

@@ -8,9 +8,9 @@ images.
 | Feature         | bun               | bunode                 | ubun-tu          | ubun-tu-node      | agents            | ubuntu                |
 | --------------- | ----------------- | ---------------------- | ---------------- | ----------------- | ----------------- | --------------------- |
 | **Base Image**  | oven/bun (Alpine) | oven/bun (Alpine)      | ubuntu:latest    | ubuntu:latest     | oven/bun (Alpine) | ubuntu:latest         |
-| **Size**        | ~142 MB | ~167 MB | ~208 MB | ~306 MB | ~1231 MB | ~157 MB |
-| **Bun Version** | 1.4.5 | 1.4.5 | 1.4.5 | 1.4.5 | 1.3.14 | ❌ |
-| **Node.js**     | ❌ | ✅ vlatest | ❌ | ✅ v26.15.0 | ✅ v22.23.2 | ❌ |
+| **Size**        | ~142 MB           | ~167 MB                | ~208 MB          | ~306 MB           | ~1231 MB          | ~157 MB               |
+| **Bun Version** | 1.4.5             | 1.4.5                  | 1.4.5            | 1.4.5             | 1.3.14            | ❌                    |
+| **Node.js**     | ❌                | ✅ vlatest             | ❌               | ✅ v26.15.0       | ✅ v22.23.2       | ❌                    |
 | **npm**         | ❌                | ✅ 10.9.0              | ❌               | ✅ 10.9.0         | ✅ 10.9.0         | ❌                    |
 | **Package Mgr** | Alpine (apk)      | Alpine (apk)           | Ubuntu (apt)     | Ubuntu (apt)      | Alpine (apk)      | Ubuntu (apt)          |
 | **Best For**    | Pure Bun projects | Full-stack development | Ubuntu workflows | Ubuntu full-stack | AI & custom tools | Tools-only automation |

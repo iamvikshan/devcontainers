@@ -3,7 +3,6 @@
 [![wakatime](https://wakatime.com/badge/github/iamvikshan/devcontainers.svg)](https://wakatime.com/badge/github/iamvikshan/devcontainers)
 [![Sync to GitLab](https://github.com/iamvikshan/devcontainers/actions/workflows/sync.yml/badge.svg)](https://github.com/iamvikshan/devcontainers/actions/workflows/sync.yml)
 [![Release DevContainers](https://github.com/iamvikshan/devcontainers/actions/workflows/releases.yml/badge.svg)](https://github.com/iamvikshan/devcontainers/actions/workflows/releases.yml)
-[![CLA Assistant](https://github.com/iamvikshan/devcontainers/actions/workflows/cla.yml/badge.svg)](https://github.com/iamvikshan/devcontainers/actions/workflows/cla.yml)
 
 </div>
 
@@ -17,12 +16,12 @@ interactive shell experience.
 
 | Image            | Size    | Base   | Bun | Node.js | Best For                  |
 | ---------------- | ------- | ------ | --- | ------- | ------------------------- |
-| **bun** | 142 MB | Alpine | ✅  | ❌      | Pure Bun projects         |
-| **bunode** | 167 MB | Alpine | ✅  | ✅      | Full-stack development    |
-| **ubun-tu** | 208 MB | Ubuntu | ✅  | ❌      | Ubuntu-based Bun projects |
-| **ubun-tu-node** | 306 MB | Ubuntu | ✅  | ✅      | Ubuntu full-stack         |
-| **agents** | 1231 MB | Alpine | ✅  | ✅      | Personal AI workspace     |
-| **ubuntu** | 157 MB | Ubuntu | ❌  | ❌      | Tools-only automation     |
+| **bun**          | 142 MB  | Alpine | ✅  | ❌      | Pure Bun projects         |
+| **bunode**       | 167 MB  | Alpine | ✅  | ✅      | Full-stack development    |
+| **ubun-tu**      | 208 MB  | Ubuntu | ✅  | ❌      | Ubuntu-based Bun projects |
+| **ubun-tu-node** | 306 MB  | Ubuntu | ✅  | ✅      | Ubuntu full-stack         |
+| **agents**       | 1231 MB | Alpine | ✅  | ✅      | Personal AI workspace     |
+| **ubuntu**       | 157 MB  | Ubuntu | ❌  | ❌      | Tools-only automation     |
 
 ### 🎯 Choose Your Image
 
