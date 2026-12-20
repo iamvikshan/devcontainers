@@ -29,7 +29,9 @@ RUN --mount=type=cache,target=/var/cache/apt,sharing=locked \
     && aube add -g @mapbox/node-pre-gyp prebuild-install omniroute opencode-ai openwiki \
     && aube approve-builds -g --all \
     # Dynamically find the virtual global directory and execute native build scripts
-    && for dir in /root/.local/share/pnpm/global-aube/*; do aube -C "$dir" rebuild; done \
+    && for dir in /root/.local/share/aube/global-aube/*; do \
+         if [ -d "$dir" ]; then aube -C "$dir" rebuild; fi; \
+       done \
     # Use -W (--ignore-workspace-root-check) to install missing binaries inside omniroute's bundled dist directory
     && for dist in /root/.cache/aube/virtual-store/omniroute*/node_modules/omniroute/dist; do \
          if [ -d "$dist" ]; then aube -C "$dist" add -W better-sqlite3 wreq-js; fi; \
