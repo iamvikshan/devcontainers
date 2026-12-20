@@ -14,7 +14,7 @@ setup, so the examples below use `zsh`.
 | **bunode**       | oven/bun | Bun, Node.js, npm, Git             | ~167 MB  | Full-stack with Bun + Node.js |
 | **ubun-tu**      | Ubuntu   | Bun, Git                           | ~208 MB  | Ubuntu-based Bun development  |
 | **ubun-tu-node** | Ubuntu   | Bun, Node.js, npm, Git             | ~306 MB  | Ubuntu-based full-stack       |
-| **agents**       | oven/bun | Bun, Node.js, npm, agy, CodeRabbit | ~1231 MB | Personal AI workspace         |
+| **agents**       | oven/bun | Bun, Node.js, npm, agy, CodeRabbit | ~1245 MB | Personal AI workspace         |
 | **ubuntu**       | Ubuntu   | Python, jq, Git, curl              | ~157 MB  | Tools-only automation         |
 
 ### 2. Registry Options
