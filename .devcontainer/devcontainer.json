@@ -1,6 +1,6 @@
 {
   "name": "uBUNtu",
-  "image": "vikshan/ubun-tu:latest",
+  "image": "vikshan/ubun-tu:latest@sha256:ab58092d71558347588a86b354f6ac57e8a773a3f25d3b09e6d139548b522c1a",
   "features": {
     "ghcr.io/devcontainers/features/docker-outside-of-docker:1.11.0": {
       "moby": false,
