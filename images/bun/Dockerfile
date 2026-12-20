@@ -1,8 +1,8 @@
-# syntax=docker/dockerfile:1
+# syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
 # 1. Define the version ARGs for Renovate to track
 # renovate: datasource=docker depName=oven/bun
-ARG BUN_VERSION="1.4.5"
+ARG BUN_VERSION="1.5.0"
 
 # Inject the tracked Bun version into the base image
 FROM oven/bun:${BUN_VERSION}-alpine
