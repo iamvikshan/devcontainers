@@ -1,0 +1,30 @@
+[fmt]
+printWidth = 80
+tabWidth = 2
+useTabs = false
+semi = false
+singleQuote = true
+jsxSingleQuote = true
+quoteProps = "as-needed"
+trailingComma = "none"
+bracketSpacing = true
+arrowParens = "avoid"
+proseWrap = "preserve"
+endOfLine = "lf"
+htmlWhitespaceSensitivity = "css"
+sortPackageJson = false
+ignorePatterns = [
+  "node_modules/",
+  "*ignore*",
+  "*lock*",
+  "CHANGELOG.md",
+  "metadata/"
+]
+
+[[fmt.overrides]]
+files = ["*.md"]
+options = { printWidth = 120 }
+
+[[fmt.overrides]]
+files = ["*.json", "*.yml", "*.yaml"]
+options = { printWidth = 100 }
