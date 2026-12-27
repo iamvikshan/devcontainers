@@ -1,3 +1,74 @@
+## [v0.5.76] - 2026-12-27
+
+All notable changes to this project are documented below. This release contains updates for the specific environments listed.
+
+### Released Environments
+
+| Container | Version | Date | Registry Links |
+|---|---|---|---|
+| agents | v0.5.76 | 2026-12-27 | [GHCR](https://ghcr.io/iamvikshan/devcontainer/agents:v0.5.76) · [Docker Hub](https://hub.docker.com/r/vikshan/agents:v0.5.76) |
+| bun | v0.5.76 | 2026-12-27 | [GHCR](https://ghcr.io/iamvikshan/devcontainer/bun:v0.5.76) · [Docker Hub](https://hub.docker.com/r/vikshan/bun:v0.5.76) |
+| bunode | v0.5.76 | 2026-12-27 | [GHCR](https://ghcr.io/iamvikshan/devcontainer/bunode:v0.5.76) · [Docker Hub](https://hub.docker.com/r/vikshan/bunode:v0.5.76) |
+| ubun-tu-node | v0.5.76 | 2026-12-27 | [GHCR](https://ghcr.io/iamvikshan/devcontainer/ubun-tu-node:v0.5.76) · [Docker Hub](https://hub.docker.com/r/vikshan/ubun-tu-node:v0.5.76) |
+| ubun-tu | v0.5.76 | 2026-12-27 | [GHCR](https://ghcr.io/iamvikshan/devcontainer/ubun-tu:v0.5.76) · [Docker Hub](https://hub.docker.com/r/vikshan/ubun-tu:v0.5.76) |
+| ubuntu | v0.5.76 | 2026-12-27 | [GHCR](https://ghcr.io/iamvikshan/devcontainer/ubuntu:v0.5.76) · [Docker Hub](https://hub.docker.com/r/vikshan/ubuntu:v0.5.76) |
+
+### Environment Tool Versions
+
+#### `agents` Environment
+```properties
+agy=latest
+aube=2.13.0
+bun=1.5.0
+coderabbit=latest
+mise=latest
+node=26.15.1
+omniroute=latest
+opencode=latest
+openwiki=latest
+r2git=latest
+ubuntu=26.04
+```
+
+#### `bun` Environment
+```properties
+bun=1.5.0
+mise=latest
+r2git=latest
+```
+
+#### `bunode` Environment
+```properties
+bun=1.5.0
+mise=latest
+node=latest
+r2git=latest
+```
+
+#### `ubun-tu-node` Environment
+```properties
+aube=2.13.0
+bun=1.5.0
+mise=latest
+node=26.15.1
+r2git=latest
+ubuntu=26.04
+```
+
+#### `ubun-tu` Environment
+```properties
+bun=1.5.0
+mise=latest
+r2git=latest
+ubuntu=26.04
+```
+
+#### `ubuntu` Environment
+```properties
+mise=latest
+ubuntu=26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
+```
+
 ## [] - 2026-12-20
 
 All notable changes to this project are documented below. This release contains updates for the specific environments listed.

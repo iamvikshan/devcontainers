@@ -8,9 +8,9 @@ images.
 | Feature         | bun               | bunode                 | ubun-tu          | ubun-tu-node      | agents            | ubuntu                |
 | --------------- | ----------------- | ---------------------- | ---------------- | ----------------- | ----------------- | --------------------- |
 | **Base Image**  | oven/bun (Alpine) | oven/bun (Alpine)      | ubuntu:latest    | ubuntu:latest     | oven/bun (Alpine) | ubuntu:latest         |
-| **Size**        | ~142 MB           | ~167 MB                | ~208 MB          | ~306 MB           | ~1245 MB          | ~157 MB               |
-| **Bun Version** | 1.4.5             | 1.4.5                  | 1.4.5            | 1.4.5             | 1.4.5             | ❌                    |
-| **Node.js**     | ❌                | ✅ vlatest             | ❌               | ✅ v26.15.0       | ✅ v26.15.0       | ❌                    |
+| **Size**        | ~170 MB           | ~167 MB                | ~233 MB          | ~334 MB           | ~1328 MB          | ~163 MB               |
+| **Bun Version** | 1.5.0             | 1.5.0                  | 1.5.0            | 1.5.0             | 1.5.0             | ❌                    |
+| **Node.js**     | ❌                | ✅ vlatest             | ❌               | ✅ v26.15.1       | ✅ v26.15.1       | ❌                    |
 | **npm**         | ❌                | ✅ 10.9.0              | ❌               | ✅ 10.9.0         | ✅ 10.9.0         | ❌                    |
 | **Package Mgr** | Alpine (apk)      | Alpine (apk)           | Ubuntu (apt)     | Ubuntu (apt)      | Alpine (apk)      | Ubuntu (apt)          |
 | **Best For**    | Pure Bun projects | Full-stack development | Ubuntu workflows | Ubuntu full-stack | AI & custom tools | Tools-only automation |
@@ -23,12 +23,12 @@ images.
 - **Full-Stack Projects** → `bunode` or `ubun-tu-node`
 - **Need Ubuntu Packages** → `ubun-tu` or `ubun-tu-node`
 - **Need Ubuntu Tools Without JS Runtimes** → `ubuntu`
-- **Smallest Size** → `ubun-tu` (208 MB)
+- **Smallest Size** → `ubun-tu` (233 MB)
 - **Most Features** → `bunode` (167 MB)
 
 ## 🐳 Image Details
 
-### 1. bun (~142 MB)
+### 1. bun (~170 MB)
 
 **Primary Image:** `ghcr.io/iamvikshan/devcontainer/bun:latest`
 
@@ -120,7 +120,7 @@ compatibility.
 }
 ```
 
-### 3. ubun-tu (~208 MB)
+### 3. ubun-tu (~233 MB)
 
 **Primary Image:** `ghcr.io/iamvikshan/devcontainer/ubun-tu:latest`
 
@@ -166,7 +166,7 @@ package ecosystem and tooling. The smallest image in our collection!
 }
 ```
 
-### 4. ubun-tu-node (~306 MB)
+### 4. ubun-tu-node (~334 MB)
 
 **Primary Image:** `ghcr.io/iamvikshan/devcontainer/ubun-tu-node:latest`
 
@@ -214,7 +214,7 @@ JavaScript runtimes.
 }
 ```
 
-### 5. agents (~1245 MB)
+### 5. agents (~1328 MB)
 
 **Primary Image:** `ghcr.io/iamvikshan/devcontainer/agents:latest`
 
@@ -258,7 +258,7 @@ JavaScript runtimes.
 }
 ```
 
-### 6. ubuntu (~157 MB)
+### 6. ubuntu (~163 MB)
 
 **Primary Image:** `ghcr.io/iamvikshan/devcontainer/ubuntu:latest`
 
@@ -320,10 +320,10 @@ Do you need Bun runtime?
 
 **Smallest to Largest:**
 
-1. **ubuntu** (~157 MB) - Tools-focused baseline
-2. **ubun-tu** (~208 MB) - Most efficient Ubuntu Bun option
-3. **bun** (~142 MB) - Most efficient Bun runtime option
-4. **ubun-tu-node** (~306 MB) - Balanced Ubuntu full-stack option
+1. **ubuntu** (~163 MB) - Tools-focused baseline
+2. **ubun-tu** (~233 MB) - Most efficient Ubuntu Bun option
+3. **bun** (~170 MB) - Most efficient Bun runtime option
+4. **ubun-tu-node** (~334 MB) - Balanced Ubuntu full-stack option
 5. **bunode** (~167 MB) - Full-featured but larger
 
 ### Compatibility Matrix
