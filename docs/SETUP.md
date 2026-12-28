@@ -11,9 +11,9 @@ setup, so the examples below use `zsh`.
 | Image            | Base     | Tools                              | Size     | Use Case                      |
 | ---------------- | -------- | ---------------------------------- | -------- | ----------------------------- |
 | **bun**          | oven/bun | Bun, Git                           | ~170 MB  | Bun-only projects             |
-| **bunode**       | oven/bun | Bun, Node.js, npm, Git             | ~167 MB  | Full-stack with Bun + Node.js |
-| **ubun-tu**      | Ubuntu   | Bun, Git                           | ~233 MB  | Ubuntu-based Bun development  |
-| **ubun-tu-node** | Ubuntu   | Bun, Node.js, npm, Git             | ~334 MB  | Ubuntu-based full-stack       |
+| **bunode**       | oven/bun | Bun, Node.js, npm, Git             | ~195 MB  | Full-stack with Bun + Node.js |
+| **ubun-tu**      | Ubuntu   | Bun, Git                           | ~239 MB  | Ubuntu-based Bun development  |
+| **ubun-tu-node** | Ubuntu   | Bun, Node.js, npm, Git             | ~340 MB  | Ubuntu-based full-stack       |
 | **agents**       | oven/bun | Bun, Node.js, npm, agy, CodeRabbit | ~1328 MB | Personal AI workspace         |
 | **ubuntu**       | Ubuntu   | Python, jq, Git, curl              | ~163 MB  | Tools-only automation         |
 

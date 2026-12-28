@@ -17,9 +17,9 @@ interactive shell experience.
 | Image            | Size    | Base   | Bun | Node.js | Best For                  |
 | ---------------- | ------- | ------ | --- | ------- | ------------------------- |
 | **bun**          | 170 MB  | Alpine | ✅  | ❌      | Pure Bun projects         |
-| **bunode**       | 167 MB  | Alpine | ✅  | ✅      | Full-stack development    |
-| **ubun-tu**      | 233 MB  | Ubuntu | ✅  | ❌      | Ubuntu-based Bun projects |
-| **ubun-tu-node** | 334 MB  | Ubuntu | ✅  | ✅      | Ubuntu full-stack         |
+| **bunode**       | 195 MB  | Alpine | ✅  | ✅      | Full-stack development    |
+| **ubun-tu**      | 239 MB  | Ubuntu | ✅  | ❌      | Ubuntu-based Bun projects |
+| **ubun-tu-node** | 340 MB  | Ubuntu | ✅  | ✅      | Ubuntu full-stack         |
 | **agents**       | 1328 MB | Alpine | ✅  | ✅      | Personal AI workspace     |
 | **ubuntu**       | 163 MB  | Ubuntu | ❌  | ❌      | Tools-only automation     |
 
