@@ -7,7 +7,7 @@ ARG BUN_VERSION="1.5.0"
 FROM oven/bun:${BUN_VERSION}-slim AS bun_source
 
 # 2. Base Image Tracking
-FROM ghcr.io/iamvikshan/devcontainer/ubuntu:latest@sha256:6d66c41c604c0b7b7f7b6d0b15438c97c81f381e62b2c82d411cebd938c51459
+FROM ghcr.io/iamvikshan/devcontainer/ubuntu:latest@sha256:2508e0fadb24424f2a54ed95a16aecd13f29dd27d4ec01d3f6e6b0fa8cc97797
 
 # 3. Re-declare ARGs for Renovate tracking and Label injection
 ARG BUN_VERSION
@@ -16,7 +16,7 @@ ARG BUN_VERSION
 ARG NODE_VERSION="26.15.1"
 
 # renovate: datasource=github-releases depName=jdx/aube
-ARG AUBE_VERSION="2.13.0"
+ARG AUBE_VERSION="2.14.0"
 
 ARG USERNAME=root
 

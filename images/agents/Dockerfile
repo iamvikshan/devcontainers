@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
-FROM ghcr.io/iamvikshan/devcontainer/ubun-tu-node:latest@sha256:d887603b65d4c1cf53bb60e4ce2f4ff6f28d5a4d4b29a1451308e7aa4afad9b7
+FROM ghcr.io/iamvikshan/devcontainer/ubun-tu-node:latest@sha256:6ac86893ad4bbe6cf693c29cc44a28c1a81984847c1e5f3ced12e7d8e06e1188
 
 # renovate: datasource=docker depName=oven/bun
 ARG BUN_VERSION="1.5.0"
@@ -8,7 +8,7 @@ ARG BUN_VERSION="1.5.0"
 ARG NODE_VERSION="26.15.1"
 
 # renovate: datasource=github-releases depName=jdx/aube
-ARG AUBE_VERSION="2.13.0"
+ARG AUBE_VERSION="2.14.0"
 
 USER root
 
