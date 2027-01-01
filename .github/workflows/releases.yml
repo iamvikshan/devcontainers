@@ -523,7 +523,7 @@ jobs:
           fetch-depth: 0
 
       - name: Setup bun
-        uses: iamvikshan/.github/.github/actions/bun@c2df815bca1e290ef03467c6cd82c3461d21b119 # main
+        uses: iamvikshan/.github/.github/actions/bun@738e9b3243e6c26ea45b6e161783f004095b6363 # main
 
       - name: Execute Notes Action
         uses: ./.github/actions/notes
@@ -566,7 +566,7 @@ jobs:
 
       - name: Push README to DockerHub
         if: steps.check_built.outputs.skip != 'true'
-        uses: peter-evans/dockerhub-description@1b9a80c056b620d92cedb9d9b5a223409c68ddfa # v5.0.0
+        uses: peter-evans/dockerhub-description@19aa72802ae6730a0c3106ae5a7927a91d2177d4 # v5.0.1
         with:
           username: ${{ env.GL_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
