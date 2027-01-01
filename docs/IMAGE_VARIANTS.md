@@ -8,7 +8,7 @@ images.
 | Feature         | bun               | bunode                 | ubun-tu          | ubun-tu-node      | agents            | ubuntu                |
 | --------------- | ----------------- | ---------------------- | ---------------- | ----------------- | ----------------- | --------------------- |
 | **Base Image**  | oven/bun (Alpine) | oven/bun (Alpine)      | ubuntu:latest    | ubuntu:latest     | oven/bun (Alpine) | ubuntu:latest         |
-| **Size**        | ~170 MB           | ~195 MB                | ~239 MB          | ~340 MB           | ~1328 MB          | ~163 MB               |
+| **Size**        | ~170 MB           | ~195 MB                | ~239 MB          | ~340 MB           | ~1460 MB          | ~163 MB               |
 | **Bun Version** | 1.5.0             | 1.5.0                  | 1.5.0            | 1.5.0             | 1.5.0             | ❌                    |
 | **Node.js**     | ❌                | ✅ vlatest             | ❌               | ✅ v26.15.1       | ✅ v26.15.1       | ❌                    |
 | **npm**         | ❌                | ✅ 10.9.0              | ❌               | ✅ 10.9.0         | ✅ 10.9.0         | ❌                    |
@@ -214,7 +214,7 @@ JavaScript runtimes.
 }
 ```
 
-### 5. agents (~1328 MB)
+### 5. agents (~1460 MB)
 
 **Primary Image:** `ghcr.io/iamvikshan/devcontainer/agents:latest`
 
